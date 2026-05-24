@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 2bc8f1c7e208be84fb8ec1923e5ed865
+  - enabled: 1
+    path: Assets/Scenes/1-1.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/1-2.unity
+    guid: 17c3a3b32fcbc454f97bb8e95bb22e9b
+  - enabled: 1
+    path: Assets/Scenes/1-3.unity
+    guid: 44d0cdcd5b5d7814aa0cb14eff6a4983
+  - enabled: 1
+    path: Assets/Scenes/1-4.unity
+    guid: 2ab28864d0aac3d4184d4bcbd855910d
+  - enabled: 1
+    path: Assets/Scenes/2-1.unity
+    guid: 73d555838bdeb024db23b6d99d38075b
+  - enabled: 1
+    path: Assets/Scenes/2-2.unity
+    guid: fbd48785af9cb58409dcfcfef33c4778
+  - enabled: 1
+    path: Assets/Scenes/2-3.unity
+    guid: 27ec2ac6cfee69d468eef83060bba1db
+  - enabled: 1
+    path: Assets/Scenes/2-4.unity
+    guid: 4b531e9b1ff7ba54b87dc27ce85f9f25
+  - enabled: 1
+    path: Assets/Scenes/3-1.unity
+    guid: 62c5812037693b64e8327e66b178fc9f
+  - enabled: 1
+    path: Assets/Scenes/3-2.unity
+    guid: a5bbc19db6a98f346acb5e5e966f5de3
+  - enabled: 1
+    path: Assets/Scenes/3-3.unity
+    guid: 99f6509315b07ae469f6dd3890139212
+  - enabled: 1
+    path: Assets/Scenes/3-4.unity
+    guid: 84d23acbced90964989b4c0f0dc36ae6
+  - enabled: 1
+    path: Assets/Scenes/4-1.unity
+    guid: 490f3af9deef49d4d998d5285c58fd0c
+  - enabled: 1
+    path: Assets/Scenes/4-2.unity
+    guid: 94dfa523106d20341b895a6c81e6aba6
+  - enabled: 1
+    path: Assets/Scenes/4-3.unity
+    guid: 7a48df2041378c4418a46fe3059092da
+  - enabled: 1
+    path: Assets/Scenes/4-4.unity
+    guid: f351e92c3225d7a4d9b8c962a72d8b72
+  - enabled: 1
+    path: Assets/Scenes/LoadLevelScene.unity
+    guid: 9d6a6f752b2d9254c86576c1325b7f47
+  - enabled: 1
+    path: Assets/Scenes/GameOverScreen.unity
+    guid: 07422fc7e581dc5499bdac5b174b7fdf
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
